@@ -1,0 +1,114 @@
+@charset "utf-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Configurações globais */
+
+* {
+    font-family: "Roboto", sans-serif;
+}
+
+.section-title {
+    font-family: "Pacifico", cursive;
+}
+
+.section-title span {
+    color: #E05F41;
+    font-family: inherit;
+}
+
+/* Cabeçalho */
+
+header {
+    background-color: #E05F41;
+    color: white;
+}
+
+header .nav-pills .nav-link.active {
+    background-color: white;
+    color: #E05F41;
+}
+
+header .nav-link,
+header .nav-link:hover {
+    color: white;
+    font-weight: bold;
+}
+
+header .navbar-brand,
+header .navbar-brand:hover {
+    color: white;
+}
+
+
+
+
+/* Carrosel */
+
+#carrosel img{
+    width: 100%;
+}
+
+/* Sobre */
+
+#sobre {
+    background-color: #FFEBE6;
+}
+
+/* Eventos */
+
+
+#eventos p {
+    text-align: justify;
+}
+/* Cardápio */
+
+#cardapio img {
+    width: 100%;
+}
+
+#cardapio h3 {
+    font-size: 1.5em;
+    font-family: 'Roboto Slab', serif;
+    font-weight: 600;
+}
+
+#cardapio {
+    background-color: #FFEBE6;
+}
+
+#cardapio button{
+    font-weight: bold;
+    color: #E05F41;
+}
+
+#cardapio .nav-pills .nav-link.active {
+    background-color: #E05F41;
+    color: white;
+}
+
+/* Contato */
+
+#contato button {
+    background-color: #E05F41;
+    color: white;
+}
+
+.form-group {
+    margin-bottom: 10px;
+}
+
+.social-list li{
+    display: inline;
+    font-size: 2em;
+}
+
+.social-list li a i {
+    color: #E05F41;
+}
+
+@media screen and (max-width: 576px) {
+    h1.navbar-brand {
+        padding-left: 10px;
+    }
+}
